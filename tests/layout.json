@@ -1,0 +1,232 @@
+[
+  {
+    "width": 360,
+    "path": "index.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1,
+    "hero": "hero-480.webp"
+  },
+  {
+    "width": 360,
+    "path": "catalog.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1
+  },
+  {
+    "width": 360,
+    "path": "product.html?id=1",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1,
+    "table": 500
+  },
+  {
+    "width": 360,
+    "path": "contacts.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 286
+  },
+  {
+    "width": 360,
+    "path": "cart.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null
+  },
+  {
+    "width": 360,
+    "path": "order.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 286
+  },
+  {
+    "width": 430,
+    "path": "index.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1,
+    "hero": "hero-480.webp"
+  },
+  {
+    "width": 430,
+    "path": "catalog.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1
+  },
+  {
+    "width": 430,
+    "path": "product.html?id=1",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 1,
+    "table": 500
+  },
+  {
+    "width": 430,
+    "path": "contacts.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 356
+  },
+  {
+    "width": 430,
+    "path": "cart.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null
+  },
+  {
+    "width": 430,
+    "path": "order.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 356
+  },
+  {
+    "width": 768,
+    "path": "index.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 3,
+    "hero": "hero-840.webp"
+  },
+  {
+    "width": 768,
+    "path": "catalog.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 2
+  },
+  {
+    "width": 768,
+    "path": "product.html?id=1",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 3,
+    "table": 710
+  },
+  {
+    "width": 768,
+    "path": "contacts.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 322
+  },
+  {
+    "width": 768,
+    "path": "cart.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null
+  },
+  {
+    "width": 768,
+    "path": "order.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 322
+  },
+  {
+    "width": 1024,
+    "path": "index.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 4,
+    "hero": "hero-840.webp"
+  },
+  {
+    "width": 1024,
+    "path": "catalog.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 3
+  },
+  {
+    "width": 1024,
+    "path": "product.html?id=1",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 4,
+    "table": 966
+  },
+  {
+    "width": 1024,
+    "path": "contacts.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 263
+  },
+  {
+    "width": 1024,
+    "path": "cart.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null
+  },
+  {
+    "width": 1024,
+    "path": "order.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 263
+  },
+  {
+    "width": 1440,
+    "path": "index.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 4,
+    "hero": "hero-840.webp"
+  },
+  {
+    "width": 1440,
+    "path": "catalog.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 3
+  },
+  {
+    "width": 1440,
+    "path": "product.html?id=1",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": 4,
+    "table": 1262
+  },
+  {
+    "width": 1440,
+    "path": "contacts.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 358
+  },
+  {
+    "width": 1440,
+    "path": "cart.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null
+  },
+  {
+    "width": 1440,
+    "path": "order.html",
+    "overflow": 0,
+    "missingAlt": 0,
+    "columns": null,
+    "input": 358
+  }
+]

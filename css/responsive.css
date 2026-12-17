@@ -1,0 +1,297 @@
+/* Mobile first. Основные стили рассчитаны на телефон. */
+@media (min-width: 360px) {
+  .actions .icon {
+    width: 35px;
+  }
+}
+@media (min-width: 430px) {
+  .actions .icon {
+    width: 42px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .logo img {
+    width: 30px;
+  }
+  .art {
+    height: 250px;
+  }
+  .hero {
+    padding: 32px 30px 56px;
+  }
+  .hero h1 {
+    font-size: 38px;
+  }
+}
+@media (min-width: 600px) {
+  .container {
+    width: min(100% - 56px, 1264px);
+  }
+  .top {
+    grid-template-areas:
+      "brand search actions"
+      "menu menu menu";
+    grid-template-columns: auto 1fr auto;
+    gap: 12px;
+  }
+  .main-nav {
+    gap: 40px;
+    justify-content: center;
+    font-size: 15px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .footer-grid > div {
+    grid-column: 1 / -1;
+  }
+  footer p {
+    max-width: 62ch;
+  }
+  .heading .link {
+    font-size: 15px;
+    gap: 9px;
+  }
+  .logo {
+    font-size: 25px;
+    gap: 6px;
+  }
+  .logo img {
+    width: 36px;
+  }
+  .actions {
+    gap: 6px;
+  }
+  .cards,
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .toolbar {
+    flex-wrap: nowrap;
+  }
+  .toolbar select {
+    max-width: 220px;
+  }
+  .panel,
+  .inside {
+    padding: 26px;
+  }
+  .art {
+    height: 300px;
+  }
+  .hero h1 {
+    font-size: 46px;
+  }
+  .hero p {
+    font-size: 17px;
+  }
+}
+@media (min-width: 768px) {
+  main {
+    padding-top: 28px;
+  }
+  .actions {
+    gap: 0;
+  }
+  .actions .icon {
+    width: 35px;
+  }
+  .footer-grid {
+    grid-template-columns: 1.25fr .6fr 1fr;
+    gap: 5%;
+  }
+  .footer-grid > div {
+    grid-column: auto;
+  }
+  footer p {
+    max-width: 43ch;
+  }
+  footer small {
+    padding-right: 80px;
+  }
+  .hero {
+    padding: 34px 5% 76px;
+    min-height: 350px;
+    justify-content: center;
+    border-radius: 28px;
+  }
+  .intro {
+    width: 52%;
+  }
+  .art picture {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(37px, 4.8vw, 65px);
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .art {
+    position: absolute;
+    inset: 5% 1% 5% auto;
+    height: 90%;
+    width: 49%;
+    margin: 0;
+  }
+  .dots {
+    bottom: 20px;
+    left: 5%;
+  }
+  .arrows {
+    right: 24px;
+    bottom: 22px;
+  }
+  .reviews {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .detail {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .detail .visual {
+    min-height: 420px;
+  }
+  .floats {
+    right: 22px;
+    bottom: 22px;
+  }
+  .floats .icon {
+    height: 52px;
+    width: 52px;
+  }
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .catalog {
+    grid-template-columns: 224px minmax(0, 1fr);
+  }
+  .catalog .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .filters {
+    position: sticky;
+    top: calc(var(--header-height) + 18px);
+    max-height: calc(100dvh - var(--header-height) - 36px);
+    overflow-y: auto;
+    padding: 18px;
+  }
+}
+@media (min-width: 960px) {
+  .about-guide {
+    grid-template-columns: 2fr 3fr;
+    gap: 7%;
+  }
+  .contact-grid {
+    grid-template-columns: minmax(366px, 1fr) 2fr;
+  }
+  .columns {
+    grid-template-columns: 1.75fr 1fr;
+    gap: 32px;
+  }
+  .actions {
+    gap: 6px;
+  }
+  .actions .icon {
+    width: 42px;
+  }
+  .actions svg {
+    width: 23px;
+    height: 23px;
+  }
+  .top {
+    grid-template-areas: "brand menu search actions";
+    grid-template-columns: auto auto 1fr auto;
+    gap: 22px;
+    padding-block: 17px;
+  }
+  .main-nav {
+    gap: 20px;
+  }
+  .hero {
+    min-height: 396px;
+  }
+  .hero h1 {
+    margin: 18px 0;
+  }
+  .hero strong {
+    font-size: 27px;
+  }
+  .hero .btn {
+    padding: 16px 26px;
+  }
+  .hero .row {
+    gap: 26px;
+  }
+  .cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .catalog .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .inside .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  main > section + section {
+    margin-top: 54px;
+  }
+}
+@media (min-width: 1100px) {
+  .container {
+    width: min(100% - 96px, 1264px);
+  }
+  .top {
+    gap: clamp(28px, 3vw, 48px);
+  }
+  .main-nav {
+    gap: 28px;
+    font-size: 16px;
+  }
+  .logo {
+    font-size: 27px;
+  }
+  .actions {
+    gap: 10px;
+  }
+  .catalog {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 30px;
+  }
+  .hero {
+    min-height: 432px;
+    padding-block: 44px 88px;
+  }
+  .hero p {
+    font-size: 18px;
+    margin-bottom: 26px;
+  }
+  .hero .btn {
+    min-width: 174px;
+  }
+  .dots {
+    bottom: 25px;
+  }
+  .card .visual {
+    height: clamp(225px, 19vw, 266px);
+  }
+  .detail {
+    gap: 50px;
+  }
+}
+@media (hover: hover) {
+  .quick {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .visual:hover .quick,
+  .visual:focus-within .quick {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
